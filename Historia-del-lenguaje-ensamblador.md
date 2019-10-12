@@ -11,6 +11,8 @@ Introducción:
 
 Historia del lenguaje ensamblador:
 
+Para comprender lo que es el lenguaje ensamblador, necesitamos primero adentrarnos en conceptos de la arquitectura computacional.
+
 *¿Qué es el lenguaje ensamblador?
 
 *Fechas importantes del Lenguaje Ensamblador
