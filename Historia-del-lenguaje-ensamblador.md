@@ -13,6 +13,16 @@ Historia del lenguaje ensamblador:
 
 Para comprender lo que es el lenguaje ensamblador, necesitamos primero adentrarnos en conceptos de la arquitectura computacional.
 
+-Memoria Ram
+
+-Comunicación CPU, RAM
+
+El CPU usualmente contiene registros,
+
+-Qué es un registro
+
+Un CPU contiene una unidad de lógica aritmética.
+
 *¿Qué es el lenguaje ensamblador?
 
 *Fechas importantes del Lenguaje Ensamblador
