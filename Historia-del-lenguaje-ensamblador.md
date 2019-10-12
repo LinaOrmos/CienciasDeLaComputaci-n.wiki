@@ -11,6 +11,16 @@ Introducción:
 
 Historia del lenguaje ensamblador:
 
+*¿Qué es el lenguaje ensamblador?
+
+*Fechas importantes del Lenguaje Ensamblador
+
+*Aplicaciones del lenguaje Ensamblador
+
+*5 Figuras que aportaron a su desarrollo
+
+
+
 
 
 
