@@ -1,0 +1,1 @@
+Bienvenido a la Wiki de Ciencias de la computación, en este repositorio podrás encontrar una colección de ensayos relacionados con la materia.
