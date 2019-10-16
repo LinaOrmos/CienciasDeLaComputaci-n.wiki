@@ -13,7 +13,12 @@ Historia del lenguaje ensamblador:
 
 Para comprender lo que es el lenguaje ensamblador, necesitamos primero adentrarnos en conceptos de la arquitectura computacional.
 
+
 -Memoria Ram
+
+Sigla de Random Access Memory (‘memoria de acceso aleatorio’
+
+ memoria RAM es la memoria principal de un dispositivo donde se almacena programas y datos informativos. 
 
 -Comunicación CPU, RAM
 
@@ -24,6 +29,10 @@ El CPU usualmente contiene registros,
 Un CPU contiene una unidad de lógica aritmética.
 
 *¿Qué es el lenguaje ensamblador?
+
+
+Patrones binarios :
+
 
 *Fechas importantes del Lenguaje Ensamblador
 
@@ -41,4 +50,8 @@ Conclusiones:
 
 
 Bibliografia:
+
+https://www.significados.com/memoria-ram/
+
+
 
