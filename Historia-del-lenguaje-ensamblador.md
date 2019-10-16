@@ -11,6 +11,11 @@ Introducción:
 
 Historia del lenguaje ensamblador:
 
+Comenzamos con Ada Lovelace traduce al matemático Luigi en su motor analítico para calcular números de Bernoulli al cual se le reconoce por algunos historiadores como el primer programa computacional.
+
+
+ 
+
 Para comprender lo que es el lenguaje ensamblador, necesitamos primero adentrarnos en conceptos de la arquitectura computacional.
 
 
